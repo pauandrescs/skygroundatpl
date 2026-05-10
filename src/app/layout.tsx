@@ -17,11 +17,6 @@ export const metadata: Metadata = {
     default: "SkyGround ATPL | Professional Pilot Training Ecosystem",
     template: "%s | SkyGround ATPL"
   },
-  icons: {
-    icon: "/images/logo.png",
-    shortcut: "/images/logo.png",
-    apple: "/images/logo.png",
-  },
   description: "The gold standard in digital ATPL preparation and pilot training aids. Real-time question banks, simulator hubs, and progress tracking for EASA & FAA flight students.",
   keywords: ["ATPL", "pilot training", "EASA exams", "FAA pilot", "flight academy", "digital logbook", "aviation question bank", "SkyGround"],
   authors: [{ name: "SkyGround Systems ASA" }],
@@ -64,6 +59,11 @@ export const metadata: Metadata = {
       'max-image-preview': 'large',
       'max-snippet': -1,
     },
+  },
+  icons: {
+    icon: '/favicon.ico',
+    shortcut: '/favicon.ico',
+    apple: '/icon.png',
   },
 };
 
