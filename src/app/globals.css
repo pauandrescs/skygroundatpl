@@ -1,26 +1,120 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@font-face {
+  font-family: "SkyGroundSans";
+  src: url("../../fonts/sans.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+@theme {
+  --color-norwegian-red: #d71921;
+  --color-norwegian-navy: #001d3d;
+  
+  --animate-float: float 6s ease-in-out infinite;
+  --animate-scan: scan 4s linear infinite;
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-20px); }
+  }
+
+  @keyframes scan {
+    0% { transform: translateY(-100%); opacity: 0; }
+    50% { opacity: 0.5; }
+    100% { transform: translateY(100%); opacity: 0; }
   }
 }
 
+:root {
+  --norwegian-red: #d71921;
+  --norwegian-navy: #001d3d;
+  --bg-app: #ffffff;
+  --bg-gray: #f2f2f2;
+  --border-color: #e5e5e5;
+  --text-main: #001d3d;
+  --text-muted: #4a4a4a;
+}
+
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--bg-app);
+  color: var(--text-main);
+  font-family: 'SkyGroundSans', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* UI UTILITIES - PURE CSS */
+.btn-norwegian {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 14px 32px;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  font-size: 11px;
+  transition: all 0.3s ease;
+  border-radius: 2px;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-primary {
+  background-color: var(--norwegian-red);
+  color: #ffffff;
+  box-shadow: 0 10px 20px rgba(215, 25, 33, 0.15);
+}
+
+.btn-primary:hover {
+  background-color: #b0141a;
+  transform: translateY(-1px);
+}
+
+.btn-outline {
+  background-color: transparent;
+  border: 2px solid var(--norwegian-navy);
+  color: var(--norwegian-navy);
+}
+
+.btn-outline:hover {
+  background-color: var(--norwegian-navy);
+  color: #ffffff;
+}
+
+.section-title {
+  font-size: 48px;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: -0.05em;
+  line-height: 1;
+}
+
+@media (max-width: 768px) {
+  .section-title {
+    font-size: 32px;
+  }
+}
+
+.section-subtitle {
+  font-size: 11px;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0.3em;
+  color: var(--norwegian-red);
+  margin-bottom: 16px;
+  display: block;
+}
+
+.card-norwegian {
+  background-color: #ffffff;
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  padding: 32px;
+  transition: all 0.3s ease;
+}
+
+.card-norwegian:hover {
+  border-color: var(--norwegian-red);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.05);
 }
