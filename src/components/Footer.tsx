@@ -146,11 +146,11 @@ export function Footer() {
         {/* Bottom Bar */}
         <div className="pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-6">
           <div className="flex flex-wrap justify-center gap-x-6 gap-y-2 text-[9px] font-black uppercase tracking-[0.1em] text-zinc-600">
-            <Link href="#" className="hover:text-white">Terms</Link>
-            <Link href="#" className="hover:text-white">Privacy</Link>
-            <Link href="#" className="hover:text-white">Cookies</Link>
-            <Link href="#" className="hover:text-white">Sitemap</Link>
-            <Link href="#" className="hover:text-white">Accessibility</Link>
+            <Link href="/legal/terms" className="hover:text-white">Terms</Link>
+            <Link href="/legal/privacy" className="hover:text-white">Privacy</Link>
+            <Link href="/legal/cookies" className="hover:text-white">Cookies</Link>
+            <Link href="/legal/sitemap" className="hover:text-white">Sitemap</Link>
+            <Link href="/legal/accessibility" className="hover:text-white">Accessibility</Link>
           </div>
 
           <div className="flex items-center gap-6">
